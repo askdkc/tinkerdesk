@@ -15,6 +15,40 @@ Open your project to try a query or call application code and see the result.
 2. Move `TinkerDesk.app` to Applications and open it.
 3. If macOS blocks the first launch, open **System Settings → Privacy & Security**, click **Open Anyway** for TinkerDesk, and confirm.
 
+## Local build
+
+### Requirements
+
+- macOS 14 or later
+- Xcode 16 or later (includes the Swift 6 toolchain)
+
+### Build and run
+
+```sh
+git clone https://github.com/askdkc/tinkerdesk.git
+cd tinkerdesk
+swift build
+swift run
+```
+
+Run the test suite with:
+
+```sh
+swift test
+```
+
+To create a macOS app bundle in `dist/TinkerDesk.app`, run:
+
+```sh
+./Scripts/package-app.sh
+```
+
+Open the generated app with:
+
+```sh
+open dist/TinkerDesk.app
+```
+
 ## Keyboard shortcuts
 
 | Shortcut | Action |

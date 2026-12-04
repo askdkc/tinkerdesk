@@ -13,7 +13,41 @@ TinkerDeskは、ローカルのLaravelプロジェクトでPHPコードを試せ
 
 1. [リリースページ](https://github.com/askdkc/tinkerdesk/releases)からアプリのZIPファイルをダウンロードして展開します。
 2. `TinkerDesk.app` を「アプリケーション」フォルダに移して開きます。
-3. 初回起動時にmacOSにブロックされた場合は、「システム設定」→「プライバシーとセキュリティ」でTinkerDeskの「このまま開く」をクリックし、起動を許可します。
+3. 初回起動時にmacOSにブロックされた場合は、「システム設定」→「プライバシーとセキュリティ」でTinkerDeskの「このまま開く」をクリックし、確認しま���。
+
+## ローカルビルド
+
+### 必要な環境
+
+- macOS 14以降
+- Xcode 16以降（Swift 6ツールチェーンを含む）
+
+### ビルドと起動
+
+```sh
+git clone https://github.com/askdkc/tinkerdesk.git
+cd tinkerdesk
+swift build
+swift run
+```
+
+テストを実行するには、次のコマンドを使います。
+
+```sh
+swift test
+```
+
+`dist/TinkerDesk.app` にmacOSアプリのバンドルを作成するには、次を実行します。
+
+```sh
+./Scripts/package-app.sh
+```
+
+作成したアプリを起動するには、次を実行します。
+
+```sh
+open dist/TinkerDesk.app
+```
 
 ## キーボードショートカット
 
